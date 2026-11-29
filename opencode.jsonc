@@ -4,8 +4,17 @@
   "providers": {
     "google": {
       "package": "@opencode/ai/providers/google",
+
       "settings": {
         "apiKey": "{env:GEMINI_PRIVATE_API_KEY}",
+      },
+
+      "models": {
+
+        "gemini-4-hydrogen": {
+          "name": "Gemini 4 Hydrogen 🏠 ⚡️",
+        },
+
       },
     },
   },
@@ -14,7 +23,7 @@
 
   "agents": {
     "build":  {
-      "model": "google/gemini-3.8-flash",
+      "model": "google/gemini-4-hydrogen",
     },
   },
 }
